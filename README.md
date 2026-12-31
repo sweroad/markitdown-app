@@ -88,3 +88,7 @@ Testa menyn och släppfunktionen:
 ```bash
 swiftc -swift-version 5 Sources/App.swift Sources/Converter.swift tests/ui.swift -o build/uitest && build/uitest
 ```
+
+## Licens
+
+[MIT](LICENSE). Markitdown, Pyodide och övriga bibliotek hämtas när du bygger och har egna licenser.
