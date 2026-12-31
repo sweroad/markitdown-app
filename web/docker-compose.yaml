@@ -1,0 +1,10 @@
+services:
+  web:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      # Bara localhost: Cloudflare Tunnel går direkt hit, förbi NPM.
+      - "127.0.0.1:8310:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro

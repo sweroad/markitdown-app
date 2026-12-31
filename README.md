@@ -6,6 +6,8 @@ En liten menyradsapp för Mac som gör om dokument till Markdown. Dra en fil til
 
 Allt körs lokalt på datorn. Konverteringen görs av [markitdown](https://github.com/microsoft/markitdown) från Microsoft, och skannade sidor läses med textigenkänningen i macOS.
 
+Kan du inte installera program finns samma konvertering som [webbsida](web/README.md). Även där stannar filerna på din egen dator.
+
 ## Använda appen
 
 | Sätt | Gör så här |
@@ -73,6 +75,7 @@ Appen är signerad lokalt, så macOS kan fråga om Hjälpmedel igen när du har 
 | `Sources/Converter.swift` | Kör motorn, textigenkänning och sparar filer |
 | `engine/convert.py` | Anropet till markitdown och rättningarna för svenska filer |
 | `engine/requirements.txt` | Python-paketen, med låsta versioner |
+| `web/` | [Webbversionen](web/README.md) |
 
 Konvertera utan gränssnitt:
 

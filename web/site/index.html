@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Till Markdown</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Till Markdown</h1>
+    <p>Filerna konverteras här i webbläsaren och skickas aldrig till någon server.</p>
+  </header>
+
+  <section id="folder" aria-label="Utmapp">
+    <div>
+      <strong id="folder-title"></strong>
+      <span id="folder-note"></span>
+    </div>
+    <div class="actions">
+      <button id="folder-allow" type="button" class="primary" hidden>Tillåt mappen</button>
+      <button id="folder-download" type="button" hidden>Ladda ner i stället</button>
+      <button id="folder-pick" type="button" hidden>Välj mapp</button>
+    </div>
+  </section>
+
+  <section id="drop" aria-label="Lägg till filer">
+    <p class="big">Släpp filer här</p>
+    <button id="browse" type="button" class="primary">Välj filer</button>
+    <input id="files" type="file" multiple hidden>
+    <p class="muted">PDF, Word, PowerPoint, Excel, Outlook, EPUB, HTML, CSV och ZIP</p>
+  </section>
+
+  <section id="queue" aria-label="Filer" hidden>
+    <div class="bar">
+      <p id="summary" role="status"></p>
+      <button id="clear" type="button">Rensa klara</button>
+    </div>
+    <ul id="list"></ul>
+  </section>
+
+  <footer><p id="engine" role="status">Förbereder konverteringen. Första gången hämtas cirka 30 MB.</p></footer>
+</main>
+</body>
+</html>
